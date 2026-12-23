@@ -631,47 +631,6 @@ NGROK_AUTH_TOKEN=your_ngrok_token
 
 ---
 
-## 💼 Portfolio & Resume Impact
-
-This project demonstrates a rare combination of AI engineering disciplines that directly maps to what top-tier companies and AI-native startups are hiring for in 2024–2025.
-
-### What This Project Proves
-
-#### 🤖 Agentic AI Systems Design
-You have built and orchestrated **multiple autonomous AI agents** (primary collector, supervisor escalator) that make independent decisions, hand off context, and operate across an end-to-end workflow without human intervention. This is the defining skill of the emerging AI Engineering discipline.
-
-#### 🔗 Workflow Orchestration
-The platform implements a complete **multi-stage, event-driven workflow pipeline** — from data ingestion through voice call through semantic analysis through email dispatch through dashboard update. Managing async state across these stages demonstrates production-grade systems design.
-
-#### 🎙️ Voice AI Engineering
-Ultravox + Twilio integration is a **non-trivial, production-relevant technical skill**. Voice AI is one of the highest-growth categories in enterprise AI adoption. Building a working voice agent that handles real phone calls, manages conversation context, and produces structured analytical output is a strong differentiator.
-
-#### 🌐 Full Stack AI Development
-The project spans the complete stack: Excel data ingestion → Node.js backend orchestration → REST APIs → real-time frontend dashboard → Chart.js analytics. This demonstrates that you can **own a feature end-to-end**, not just contribute to a slice.
-
-#### 📦 AI Product Engineering
-You have not just trained a model — you have built an **AI-powered product** with real business logic: scoring engines, decision trees, escalation policies, email automation, and a live operations dashboard. This is the difference between a data science project and an AI product.
-
-### How to Position This on Your Resume
-
-```
-AI Collections Platform | Node.js · Ultravox · Twilio · Chart.js · LLM APIs
-• Designed and built an end-to-end agentic AI platform automating the full
-  payment recovery lifecycle across voice, analysis, and communications layers
-• Integrated Ultravox Voice AI with Twilio PSTN to conduct autonomous
-  outbound collections calls with real-time transcript analysis
-• Implemented multi-agent orchestration with autonomous escalation routing
-  between primary and supervisor AI agents based on LLM-scored risk signals
-• Built LLM-powered semantic pipeline to extract payment intent, commitments,
-  and objections from unstructured conversation transcripts
-• Engineered multi-factor Recovery Scoring and Priority Engine to rank
-  accounts by collection probability across 6 weighted dimensions
-• Deployed real-time collections dashboard with Chart.js analytics, live
-  KPI monitoring, and one-click recommendation execution
-```
-
----
-
 ## 🗺️ Future Roadmap
 
 | Milestone | Feature | Status |
@@ -709,14 +668,6 @@ git push origin feature/your-feature-name
 Please follow the existing code style and ensure your changes do not break the core workflow pipeline.
 
 ---
-
-## 📄 License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
 
 **Built with purposeful engineering. Designed to recover value at scale.**
 
